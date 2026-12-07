@@ -4,7 +4,7 @@
   "name": "Vulkan and Shader SDK",
   "description": "Vulkan headers, diagnostics, glslang and SPIR-V development tools.",
   "version": "1.4.341",
-  "image": "ghcr.io/containerpak/sdk-vulkan@sha256:1fbff5eb5ca0c46f675674dc794787f7bd400c1c29b33eea1c03fe5d5d646086",
+  "image": "ghcr.io/containerpak/sdk-vulkan@sha256:d9dacd277cea4938e696d7cf2422b9f2c5ba2ec4edadadd701491c3da16f1993",
   "binaries": [
     "/usr/bin/glslang",
     "/usr/bin/glslangValidator",
